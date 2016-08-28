@@ -25,7 +25,13 @@ $ git checkout -b develop origin/develop
 
 #### 追跡ブランチを確認したいときは、以下のコマンドを実行。
 ```
-$ git branch vv
+$ git branch -vv
+  aaa     c86c44b [origin/aaa] Add ORIGIN_ORIGIN_MASTER.md
+  bbb     c86c44b [origin/bbb] Add ORIGIN_ORIGIN_MASTER.md
+* ccc     c86c44b [origin/ccc] Add ORIGIN_ORIGIN_MASTER.md
+  develop c86c44b [origin/develop] Add ORIGIN_ORIGIN_MASTER.md
+  issue   c86c44b [origin/issue] Add ORIGIN_ORIGIN_MASTER.md
+  master  c86c44b [origin/master] Add ORIGIN_ORIGIN_MASTER.md
 ```
 
 

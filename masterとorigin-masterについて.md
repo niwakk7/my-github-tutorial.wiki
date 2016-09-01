@@ -6,10 +6,13 @@
 #### よくあるmasterとorigin/masterで考えると、要点は以下。
 - ローカルにはmasterとorigin/masterの2つのブランチが存在する。
 - master はローカルの更新を見ている。
-- origin/masterはリモート側の更新を見ている。
+- origin/masterはリモート側の更新を見ている。**(リモート側を参照している)**
 - git fetchを行った際に origin/masterは最新になるがmaster は更新されない。
 - git merge origin/master を行うと master ← origin/masterへmerge される。
 
+```
+origin/masterは、リモートを*参照している*という考え方が重要。ちなみにgit fetchを行うと、参照が更新される。
+```
 #### 図にするとこんな感じ。
 ![top-page](https://github.com/niwakk7/my-github-tutorial/blob/master/images/origin_origin_master_1.png)
 

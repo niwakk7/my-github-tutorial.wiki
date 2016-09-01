@@ -11,3 +11,13 @@ git push -u [リモートリポジトリ] [ローカルブランチ名]:[リモ�
 $ git push -u ssh://git@github.com/niwakk7/my_github_tutorial.git master:master
 ```
 したがって、上記コマンドは、*ssh://git@github.com/niwakk7/my_github_tutorial.gitのmasterというリモートブランチに、masterというローカルブランチをpushする*ということである。
+
+これを、originを使って書き換えると、以下のようになる。
+```
+$ git push -u origin master:master
+```
+ローカルブランチ名とリモートブランチ名が同じである場合は、省略して以下のように書くことができる。
+```
+$ git push -u origin master
+```
+
